@@ -1,0 +1,56 @@
+.month-grid {
+  background-color: white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+.month-grid-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  background-color: #f9fafb;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.month-grid-day-name {
+  padding: 0.75rem;
+  text-align: center;
+  font-weight: 600;
+  color: #374151;
+  font-size: 0.875rem;
+  border-right: 1px solid #e5e7eb;
+}
+
+.month-grid-day-name:last-child {
+  border-right: none;
+}
+
+.month-grid-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.month-grid-week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.month-grid-week:last-child {
+  border-bottom: none;
+}
+
+.month-grid-week > * {
+  border-right: 1px solid #e5e7eb;
+}
+
+.month-grid-week > *:last-child {
+  border-right: none;
+}
+
+@media (max-width: 768px) {
+  .month-grid-day-name {
+    padding: 0.5rem 0.25rem;
+    font-size: 0.75rem;
+  }
+}

@@ -1,0 +1,6 @@
+.month-view {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Reuse calendar-header styles from WeekView.css */

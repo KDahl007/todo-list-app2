@@ -1,0 +1,89 @@
+.week-grid {
+  background-color: white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+.week-grid-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  background-color: #f9fafb;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.week-grid-day-name {
+  padding: 0.75rem;
+  text-align: center;
+  font-weight: 600;
+  color: #374151;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.week-grid-day-name:last-child {
+  border-right: none;
+}
+
+.day-name-full {
+  font-size: 0.875rem;
+}
+
+.day-name-short {
+  display: none;
+  font-size: 0.875rem;
+}
+
+.day-date {
+  font-size: 0.75rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.week-grid-body {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.week-grid-body > * {
+  border-right: 1px solid #e5e7eb;
+}
+
+.week-grid-body > *:last-child {
+  border-right: none;
+}
+
+@media (max-width: 1024px) {
+  .day-name-full {
+    display: none;
+  }
+
+  .day-name-short {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .week-grid-header {
+    grid-template-columns: repeat(7, 1fr);
+  }
+
+  .week-grid-body {
+    grid-template-columns: repeat(7, 1fr);
+  }
+
+  .week-grid-day-name {
+    padding: 0.5rem 0.25rem;
+  }
+
+  .day-name-full,
+  .day-name-short {
+    font-size: 0.75rem;
+  }
+
+  .day-date {
+    font-size: 0.625rem;
+  }
+}
